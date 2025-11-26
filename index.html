@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeria do Curso de Fotografia</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg aria-hidden="true" style="display:none">
+      <symbol id="icon-prev" viewBox="0 0 24 24">
+        <path d="M15 18l-6-6 6-6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+      <symbol id="icon-next" viewBox="0 0 24 24">
+        <path d="M9 6l6 6-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+      <symbol id="icon-flip" viewBox="0 0 24 24">
+        <path d="M21 12v6h-6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M3 12a9 9 0 0 0 9 9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+    </svg>
+    <section class="hero">
+      <div class="box-txt">
+        <h1>Catálogo de Fotos</h1>
+        <p class="subtitle">Turma 120</p>
+        <div class="hero-cta">
+          <button class="btn" id="view-gallery" type="button" aria-label="Ver galeria de fotos">Ver Galeria</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="item"><img src="imgs/vit2.JPEG" alt="Vitor" loading="lazy" data-full="imgs/vit2.JPEG" data-title="Vitor no Estúdio" data-author="João Silva" data-date="12/2024" data-desc="Luz principal à direita. Técnica: exposição longa." /></div>
+      <div class="item tall"><img src="imgs/avi.JPEG" alt="avião" loading="lazy" data-full="imgs/avi.JPEG" data-title="Avião ao Entardecer" data-author="Marina Costa" data-date="03/2025" data-desc="Ajustes: ISO 200, f/4. Cores quentes no horizonte." /></div>
+      <div class="item wide"><img src="imgs/pisc.JPEG" alt="piscina" loading="lazy" data-full="imgs/pisc.JPEG" data-title="Reflexos na Piscina" data-author="Lucas Oliveira" data-date="07/2024" data-desc="Composição central com simetria; aproveitado reflexo para profundidade." /></div>
+      <div class="item"><img src="imgs/vinda.JPEG" alt="vitor-fernanda" loading="lazy" data-title="Entrada do Casal" data-author="Ana Pereira" data-date="09/2024" data-desc="Captura espontânea com luz natural, sensibilidade ao momento." /></div>
+      <div class="item wide"><img src="imgs/vit1.JPEG" alt="Vitor" loading="lazy" data-title="Retrato com Rebatedor" data-author="Bruno Ramos" data-date="11/2024" data-desc="Uso de rebatedor para preenchimento e suavização de sombras." /></div>
+      <div class="item tall"><img src="imgs/vit3.JPEG" alt="Vitor" loading="lazy" data-title="Preto e Branco" data-author="Carla Mendes" data-date="05/2025" data-desc="Alto contraste com tratamento em pós-produção; foco em textura." /></div>
+      <div class="item"><img src="imgs/vit4.JPEG" alt="vitor" loading="lazy" data-title="Detalhe da Câmera" data-author="Felipe Souza" data-date="02/2025" data-desc="Mão segurando câmera, profundidade de campo reduzida; destaque do equipamento." /></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
